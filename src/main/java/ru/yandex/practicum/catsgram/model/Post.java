@@ -18,6 +18,5 @@ public class Post {
     Instant postDate;
 
     public Post() {
-
     }
 }
